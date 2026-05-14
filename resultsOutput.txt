@@ -1,0 +1,1216 @@
+*****Manifest*****
+Manifest file for com.sega.sonicdash version 1711715342
+  Activities:
+    com.hardlightstudio.dev.sonicdash.plugin.DashActivity
+      Intent filter:
+        Actions: [android.intent.action.VIEW]
+        Categories: [android.intent.category.BROWSABLE, android.intent.category.DEFAULT]
+        Data:
+          scheme=fb301289123310261, host=null, portnull, pathnull, MIME type=null
+      Intent filter:
+        Actions: [android.intent.action.MAIN]
+        Categories: [android.intent.category.LEANBACK_LAUNCHER, android.intent.category.LAUNCHER]
+    com.facebook.LoginActivity
+    com.sega.sdk.agent.push.SGActivity
+    com.google.android.gms.ads.AdActivity
+    com.fuelpowered.lib.propeller.PropellerSDKActivity
+    com.fuelpowered.lib.propeller.PropellerSDKNotificationActivity
+    com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelmessageactivity
+    com.mopub.mobileads.MoPubActivity
+    com.mopub.mobileads.MraidActivity
+    com.mopub.common.MoPubBrowser
+    com.mopub.mobileads.MraidVideoPlayerActivity
+    com.unity3d.ads.adunit.AdUnitActivity
+    com.unity3d.ads.adunit.AdUnitSoftwareActivity
+    com.flurry.android.FlurryFullscreenTakeoverActivity
+    com.ironsource.mobilcore.InterstitialVideoActivity
+    com.inmobi.rendering.InMobiAdActivity
+    com.chartboost.sdk.CBImpressionActivity
+    com.supersonicads.sdk.controller.ControllerActivity
+    com.supersonicads.sdk.controller.InterstitialActivity
+    com.supersonicads.sdk.controller.OpenUrlActivity
+    com.adcolony.sdk.AdColonyInterstitialActivity
+    com.adcolony.sdk.AdColonyAdViewActivity
+    com.applovin.adview.AppLovinInterstitialActivity
+    com.applovin.adview.AppLovinConfirmationActivity
+    com.tapjoy.TJAdUnitActivity
+    com.tapjoy.mraid.view.ActionHandler
+    com.tapjoy.mraid.view.Browser
+    com.tapjoy.TJContentActivity
+    com.vungle.publisher.VideoFullScreenAdActivity
+    com.vungle.publisher.MraidFullScreenAdActivity
+    com.tapdaq.sdk.TMTestActivity
+    com.tapdaq.sdk.TMTestNativeActivity
+    com.tapdaq.sdk.TMInterstitialActivity
+    com.tapdaq.sdk.TMMoreAppsActivity
+    com.tapdaq.sdk.TMInterstitialActivity
+    com.hardlightstudio.dev.sonicdash.plugin.InGameWebViewActivity
+    com.unity3d.player.VideoPlayer
+    com.google.android.gms.ads.purchase.InAppPurchaseActivity
+    com.google.android.gms.common.api.GoogleApiActivity
+
+  Activity Aliases:
+  
+   Services:
+    com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice
+      Intent filter:
+        Actions: [com.google.android.c2dm.intent.RECEIVE]
+    com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice
+      Intent filter:
+        Actions: [com.google.android.gms.iid.InstanceID]
+    com.ironsource.mobilcore.MobileCoreReport
+    com.inmobi.signals.activityrecognition.ActivityRecognitionManager
+    com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService
+    universal.tools.notifications.NotificationIntentService
+    com.google.android.gms.measurement.AppMeasurementService
+    com.google.firebase.iid.FirebaseInstanceIdService
+      Intent filter:
+        Actions: [com.google.firebase.INSTANCE_ID_EVENT]
+  
+   Receivers:
+    com.appsflyer.MultipleInstallBroadcastReceiver
+      Intent filter:
+        Actions: [com.android.vending.INSTALL_REFERRER]
+   
+    com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver
+    com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver
+    com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessagereceiver
+      Intent filter:
+        Actions: [com.google.android.c2dm.intent.REGISTRATION, com.google.android.c2dm.intent.RECEIVE]
+        Categories: [com.sega.sonicdash]
+    
+    com.ironsource.mobilcore.InstallationTracker
+    com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver
+      Intent filter:
+        Actions: [com.inmobi.share.id]
+    
+    com.hardlightstudio.dev.sonicdash.plugin.GcmBroadcastReceiver
+      Intent filter:
+        Actions: [com.google.android.c2dm.intent.REGISTRATION, com.google.android.c2dm.intent.RECEIVE]
+        Categories: [com.sega.sonicdash]
+    universal.tools.notifications.AlarmBroadcastReceiver
+    
+    com.google.android.gms.measurement.AppMeasurementReceiver
+      Intent filter:
+        Actions: [com.google.android.gms.measurement.UPLOAD]
+    
+    com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver
+      Intent filter:
+        Actions: [com.android.vending.INSTALL_REFERRER]
+    
+    com.google.firebase.iid.FirebaseInstanceIdReceiver
+      Intent filter:
+        Actions: [com.google.android.c2dm.intent.REGISTRATION, com.google.android.c2dm.intent.RECEIVE]
+        Categories: [com.sega.sonicdash]
+    
+    com.google.firebase.iid.FirebaseInstanceIdInternalReceiver
+  Providers:
+    com.google.firebase.provider.FirebaseInitProvider
+      authority: com.sega.sonicdash.firebaseinitprovider
+
+*****Result*****
+com.adcolony.sdk.AdColonyPubServicesConReceiver/void onReceive(android.content.Context,android.content.Intent) : $z0 = virtualinvoke $r2.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("noConnectivity", 0)
+Components: [com.adcolony.sdk.AdColonyPubServicesConReceiver]
+    0 : [noConnectivity]
+
+com.adcolony.sdk.bg$10/void run() : virtualinvoke $r9.<android.content.Context: android.content.Intent registerReceiver(android.content.BroadcastReceiver,android.content.IntentFilter)>($r8, $r2)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [com.adcolony.sdk.AdColonyPubServicesConReceiver]
+    1 : null
+
+com.adcolony.sdk.bg$13/void run() : virtualinvoke $r12.<android.content.Context: void startActivity(android.content.Intent)>($r2)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity, com.adcolony.sdk.AdColonyPubServicesConReceiver]
+    0 : null
+
+com.adcolony.sdk.cj$5/void run() : virtualinvoke $r6.<android.content.Context: void startActivity(android.content.Intent)>($r2)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity, com.adcolony.sdk.AdColonyPubServicesConReceiver]
+    0 : null
+
+com.applovin.adview.AppLovinConfirmationActivity/void onCreate(android.os.Bundle) : $r5 = virtualinvoke $r4.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("dialog_body")
+Components: [com.applovin.adview.AppLovinConfirmationActivity]
+    0 : [dialog_body]
+
+com.applovin.adview.AppLovinConfirmationActivity/void onCreate(android.os.Bundle) : $r5 = virtualinvoke $r4.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("dialog_button_text")
+Components: [com.applovin.adview.AppLovinConfirmationActivity]
+    0 : [dialog_button_text]
+
+com.applovin.adview.AppLovinConfirmationActivity/void onCreate(android.os.Bundle) : $r5 = virtualinvoke $r4.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("dialog_title")
+Components: [com.applovin.adview.AppLovinConfirmationActivity]
+    0 : [dialog_title]
+
+com.applovin.adview.AppLovinInterstitialActivity/void onCreate(android.os.Bundle) : $r6 = virtualinvoke $r5.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("com.applovin.interstitial.wrapper_id")
+Components: [com.applovin.adview.AppLovinInterstitialActivity]
+    0 : [com.applovin.interstitial.wrapper_id]
+
+com.applovin.sdk.AppLovinSdkUtils/boolean a(android.content.Context) : $z0 = virtualinvoke $r1.<android.os.Bundle: boolean getBoolean(java.lang.String,boolean)>("applovin.sdk.verbose_logging", 0)
+Components: [com.applovin.adview.AppLovinInterstitialActivity]
+    0 : [applovin.sdk.verbose_logging]
+
+com.applovin.sdk.AppLovinSdkUtils/java.lang.String c(android.content.Context) : $r3 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>("applovin.sdk.auto_preload_ad_sizes")
+Components: [com.applovin.adview.AppLovinInterstitialActivity]
+    0 : [applovin.sdk.auto_preload_ad_sizes]
+
+com.applovin.sdk.AppLovinSdkUtils/java.lang.String d(android.content.Context) : $r2 = virtualinvoke $r1.<android.os.Bundle: java.lang.String getString(java.lang.String)>("applovin.sdk.auto_preload_ad_types")
+Components: [com.applovin.adview.AppLovinInterstitialActivity]
+    0 : [applovin.sdk.auto_preload_ad_types]
+
+com.applovin.sdk.AppLovinSdkUtils/java.lang.String retrieveSdkKey(android.content.Context) : $r2 = virtualinvoke $r1.<android.os.Bundle: java.lang.String getString(java.lang.String)>("applovin.sdk.key")
+Components: [com.applovin.adview.AppLovinInterstitialActivity]
+    0 : [applovin.sdk.key]
+
+com.applovin.sdk.AppLovinSdkUtils/long b(android.content.Context) : $i1 = virtualinvoke $r1.<android.os.Bundle: int getInt(java.lang.String,int)>("applovin.sdk.ad_refresh_seconds", -100)
+Components: [com.applovin.adview.AppLovinInterstitialActivity]
+    0 : [applovin.sdk.ad_refresh_seconds]
+
+com.appsflyer.AppsFlyerLib/void monitor(android.content.Context,java.lang.String,java.lang.String,java.lang.String) : virtualinvoke $r1.<android.content.Context: void sendBroadcast(android.content.Intent)>($r4)
+Components: [com.appsflyer.MultipleInstallBroadcastReceiver]
+    0 : null
+
+com.appsflyer.AppsFlyerLib/void onReceive(android.content.Context,android.content.Intent) : $r3 = virtualinvoke $r2.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("referrer")
+Components: [com.appsflyer.MultipleInstallBroadcastReceiver]
+    0 : [referrer]
+
+com.appsflyer.AppsFlyerLib/void onReceive(android.content.Context,android.content.Intent) : $r3 = virtualinvoke $r2.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("shouldMonitor")
+Components: [com.appsflyer.MultipleInstallBroadcastReceiver]
+    0 : [shouldMonitor]
+
+com.appsflyer.AppsFlyerLib/void onReceive(android.content.Context,android.content.Intent) : $r6 = virtualinvoke $r2.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("TestIntegrationMode")
+Components: [com.appsflyer.MultipleInstallBroadcastReceiver]
+    0 : [TestIntegrationMode]
+
+com.appsflyer.MultipleInstallBroadcastReceiver/void onReceive(android.content.Context,android.content.Intent) : $r5 = virtualinvoke $r2.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("referrer")
+Components: [com.appsflyer.MultipleInstallBroadcastReceiver]
+    0 : [referrer]
+
+com.appsflyer.MultipleInstallBroadcastReceiver/void onReceive(android.content.Context,android.content.Intent) : $r6 = virtualinvoke $r2.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("TestIntegrationMode")
+Components: [com.appsflyer.MultipleInstallBroadcastReceiver]
+    0 : [TestIntegrationMode]
+
+com.crashlytics.android.core.DevicePowerStateListener/void <init>(android.content.Context) : $r6 = virtualinvoke $r1.<android.content.Context: android.content.Intent registerReceiver(android.content.BroadcastReceiver,android.content.IntentFilter)>(null, $r5)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [null_type]
+    1 : null
+
+com.crashlytics.android.core.DevicePowerStateListener/void <init>(android.content.Context) : virtualinvoke $r1.<android.content.Context: android.content.Intent registerReceiver(android.content.BroadcastReceiver,android.content.IntentFilter)>($r7, $r5)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [com.facebook.widget.LikeView$LikeControllerBroadcastReceiver, universal.tools.notifications.ScheduledNotificationsRestorer, com.facebook.ads.internal.adapters.q, com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver, com.google.firebase.iid.FirebaseInstanceIdService$1, com.tapdaq.sdk.adnetworks.adcolony.ACService$ServiceReceiver, com.google.firebase.iid.FirebaseInstanceIdReceiver, com.fuelpowered.lib.propeller.PropellerSDKActivity$8, android.support.v4.content.WakefulBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementReceiver, com.tapdaq.sdk.adnetworks.chartboost.CBService$ServiceReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessagereceiver, com.google.android.gms.gcm.GcmReceiver, com.facebook.ads.internal.DisplayAdController$c, com.facebook.FacebookBroadcastReceiver, com.hardlightstudio.dev.sonicdash.plugin.GcmBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver, com.mopub.mraid.RewardedPlayableBroadcastReceiver, com.mopub.mobileads.EventForwardingBroadcastReceiver, com.vungle.publisher.cc, com.google.firebase.iid.FirebaseInstanceIdInternalReceiver, com.tapdaq.sdk.adnetworks.applovin.ALService$ServiceReceiver, com.vungle.publisher.ur, com.tapdaq.sdk.ads.TDAdService$ServiceReceiver, com.appsflyer.MultipleInstallBroadcastReceiver, com.facebook.BoltsMeasurementEventListener, com.flurry.android.InstallReceiver, com.mopub.mobileads.RewardedVideoBroadcastReceiver, com.mopub.mobileads.BaseBroadcastReceiver, com.vungle.publisher.lv, com.facebook.UiLifecycleHelper$ActiveSessionBroadcastReceiver, com.google.android.gms.iid.InstanceIDListenerService$2, com.flurry.sdk.iw, universal.tools.notifications.AlarmBroadcastReceiver, com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver, com.adcolony.sdk.AdColonyPubServicesConReceiver, android.support.v4.media.TransportMediatorJellybeanMR2$3, com.appsflyer.SingleInstallBroadcastReceiver, com.facebook.internal.LikeActionController$4, com.facebook.internal.SessionTracker$ActiveSessionBroadcastReceiver, com.crashlytics.android.core.DevicePowerStateListener$1, com.tapdaq.sdk.listeners.TMListenerHandler$EventReceiver, com.crashlytics.android.core.DevicePowerStateListener$2, com.facebook.ads.NativeAd$b, com.facebook.ads.internal.adapters.v, com.tapjoy.TJAdUnitActivity$a]
+    1 : null
+
+
+com.crashlytics.android.core.DevicePowerStateListener/void <init>(android.content.Context) : virtualinvoke $r1.<android.content.Context: android.content.Intent registerReceiver(android.content.BroadcastReceiver,android.content.IntentFilter)>($r7, $r5)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [com.facebook.widget.LikeView$LikeControllerBroadcastReceiver, universal.tools.notifications.ScheduledNotificationsRestorer, com.facebook.ads.internal.adapters.q, com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver, com.google.firebase.iid.FirebaseInstanceIdService$1, com.tapdaq.sdk.adnetworks.adcolony.ACService$ServiceReceiver, com.google.firebase.iid.FirebaseInstanceIdReceiver, com.fuelpowered.lib.propeller.PropellerSDKActivity$8, android.support.v4.content.WakefulBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementReceiver, com.tapdaq.sdk.adnetworks.chartboost.CBService$ServiceReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessagereceiver, com.google.android.gms.gcm.GcmReceiver, com.facebook.ads.internal.DisplayAdController$c, com.facebook.FacebookBroadcastReceiver, com.hardlightstudio.dev.sonicdash.plugin.GcmBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver, com.mopub.mraid.RewardedPlayableBroadcastReceiver, com.mopub.mobileads.EventForwardingBroadcastReceiver, com.vungle.publisher.cc, com.google.firebase.iid.FirebaseInstanceIdInternalReceiver, com.tapdaq.sdk.adnetworks.applovin.ALService$ServiceReceiver, com.vungle.publisher.ur, com.tapdaq.sdk.ads.TDAdService$ServiceReceiver, com.appsflyer.MultipleInstallBroadcastReceiver, com.facebook.BoltsMeasurementEventListener, com.flurry.android.InstallReceiver, com.mopub.mobileads.RewardedVideoBroadcastReceiver, com.mopub.mobileads.BaseBroadcastReceiver, com.vungle.publisher.lv, com.facebook.UiLifecycleHelper$ActiveSessionBroadcastReceiver, com.google.android.gms.iid.InstanceIDListenerService$2, com.flurry.sdk.iw, universal.tools.notifications.AlarmBroadcastReceiver, com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver, com.adcolony.sdk.AdColonyPubServicesConReceiver, android.support.v4.media.TransportMediatorJellybeanMR2$3, com.appsflyer.SingleInstallBroadcastReceiver, com.facebook.internal.LikeActionController$4, com.facebook.internal.SessionTracker$ActiveSessionBroadcastReceiver, com.crashlytics.android.core.DevicePowerStateListener$1, com.tapdaq.sdk.listeners.TMListenerHandler$EventReceiver, com.crashlytics.android.core.DevicePowerStateListener$2, com.facebook.ads.NativeAd$b, com.facebook.ads.internal.adapters.v, com.tapjoy.TJAdUnitActivity$a]
+    1 : null
+
+com.crashlytics.android.core.ManifestUnityVersionProvider/java.lang.String getUnityVersion() : $r5 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>("io.fabric.unity.crashlytics.version")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [io.fabric.unity.crashlytics.version]
+
+com.facebook.AccessToken/com.facebook.AccessToken createFromCache(android.os.Bundle) : $r4 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>("com.facebook.TokenCachingStrategy.Token")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity]
+    0 : [com.facebook.TokenCachingStrategy.Token]
+
+com.facebook.AccessToken/java.util.List getPermissionsFromBundle(android.os.Bundle,java.lang.String) : $r3 = virtualinvoke $r0.<android.os.Bundle: java.util.ArrayList getStringArrayList(java.lang.String)>($r1)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity]
+    0 : [com.facebook.TokenCachingStrategy.DeclinedPermissions, com.facebook.TokenCachingStrategy.Permissions]
+
+com.facebook.AppEventsLogger$AppEvent/void <init>(android.content.Context,java.lang.String,java.lang.Double,android.os.Bundle,boolean) : $r9 = virtualinvoke $r3.<android.os.Bundle: java.lang.Object get(java.lang.String)>($r5)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity, com.facebook.LoginActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [(.*)]
+
+com.facebook.LoginActivity/void onCreate(android.os.Bundle) : $r4 = virtualinvoke $r1.<android.os.Bundle: java.lang.String getString(java.lang.String)>("callingPackage")
+Components: [com.facebook.LoginActivity]
+    0 : [callingPackage]
+
+com.facebook.LoginActivity/void onCreate(android.os.Bundle) : $r5 = virtualinvoke $r1.<android.os.Bundle: java.io.Serializable getSerializable(java.lang.String)>("authorizationClient")
+Components: [com.facebook.LoginActivity]
+    0 : [authorizationClient]
+
+com.facebook.LoginActivity/void onCreate(android.os.Bundle) : $r5 = virtualinvoke $r7.<android.content.Intent: java.io.Serializable getSerializableExtra(java.lang.String)>("request")
+Components: [com.facebook.LoginActivity]
+    0 : [request]
+
+com.facebook.Request/void processRequest(com.facebook.RequestBatch,com.facebook.internal.Logger,int,java.net.URL,java.io.OutputStream) : $r12 = virtualinvoke $r9.<android.os.Bundle: java.lang.Object get(java.lang.String)>($r13)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity, com.facebook.LoginActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [(.*)]
+
+com.facebook.Request/void serializeParameters(android.os.Bundle,com.facebook.Request$Serializer,com.facebook.Request) : $r5 = virtualinvoke $r0.<android.os.Bundle: java.lang.Object get(java.lang.String)>($r6)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity, com.facebook.LoginActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [(.*)]
+
+com.facebook.Session/boolean onActivityResult(android.app.Activity,int,int,android.content.Intent) : $r10 = virtualinvoke $r2.<android.content.Intent: java.io.Serializable getSerializableExtra(java.lang.String)>("com.facebook.LoginActivity:Result")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [com.facebook.LoginActivity:Result]
+
+com.facebook.Settings/void loadDefaultsFromMetadata(android.content.Context) : $r3 = virtualinvoke $r5.<android.os.Bundle: java.lang.String getString(java.lang.String)>("com.facebook.sdk.ApplicationId")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity, com.facebook.LoginActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [com.facebook.sdk.ApplicationId]
+
+com.facebook.Settings/void loadDefaultsFromMetadata(android.content.Context) : $r3 = virtualinvoke $r5.<android.os.Bundle: java.lang.String getString(java.lang.String)>("com.facebook.sdk.ClientToken")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity, com.facebook.LoginActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [com.facebook.sdk.ClientToken]
+
+com.facebook.SharedPreferencesTokenCachingStrategy/void serializeKey(java.lang.String,android.os.Bundle,android.content.SharedPreferences$Editor) : $r5 = virtualinvoke $r2.<android.os.Bundle: java.lang.Object get(java.lang.String)>($r1)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity, com.facebook.LoginActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [(.*)]
+
+com.facebook.TokenCachingStrategy/boolean hasTokenInformation(android.os.Bundle) : $l2 = virtualinvoke $r0.<android.os.Bundle: long getLong(java.lang.String,long)>("com.facebook.TokenCachingStrategy.ExpirationDate", 0L)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity]
+    0 : [com.facebook.TokenCachingStrategy.ExpirationDate]
+
+com.facebook.TokenCachingStrategy/boolean hasTokenInformation(android.os.Bundle) : $r1 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>("com.facebook.TokenCachingStrategy.Token")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity]
+    0 : [com.facebook.TokenCachingStrategy.Token]
+
+com.facebook.TokenCachingStrategy/com.facebook.AccessTokenSource getSource(android.os.Bundle) : $r1 = virtualinvoke $r0.<android.os.Bundle: java.io.Serializable getSerializable(java.lang.String)>("com.facebook.TokenCachingStrategy.AccessTokenSource")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity]
+    0 : [com.facebook.TokenCachingStrategy.AccessTokenSource]
+
+com.facebook.TokenCachingStrategy/com.facebook.AccessTokenSource getSource(android.os.Bundle) : $z0 = virtualinvoke $r0.<android.os.Bundle: boolean getBoolean(java.lang.String)>("com.facebook.TokenCachingStrategy.IsSSO")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity]
+    0 : [com.facebook.TokenCachingStrategy.IsSSO]
+
+com.facebook.TokenCachingStrategy/java.util.Date getDate(android.os.Bundle,java.lang.String) : $l1 = virtualinvoke $r0.<android.os.Bundle: long getLong(java.lang.String,long)>($r1, -9223372036854775808L)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity]
+    0 : [com.facebook.TokenCachingStrategy.ExpirationDate, com.facebook.TokenCachingStrategy.LastRefreshDate]
+
+com.facebook.ads.internal.i.a.a$3/void onClick(android.view.View) : virtualinvoke $r6.<android.content.Context: void startActivity(android.content.Intent)>($r2)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.facebook.ads.internal.i.c/void h() : virtualinvoke $r5.<android.content.Context: void startActivity(android.content.Intent)>($r1)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : null
+
+com.facebook.ads.internal.i.c/void h() : virtualinvoke $r5.<android.content.Context: void startActivity(android.content.Intent)>($r1)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : null
+
+com.facebook.ads.internal.util.i/com.facebook.ads.internal.util.i$a a(android.content.ContentResolver) : $r5 = virtualinvoke $r0.<android.content.ContentResolver: android.database.Cursor query(android.net.Uri,java.lang.String[],java.lang.String,java.lang.String[],java.lang.String)>($r2, $r1, null, null, null)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.mopub.mobileads.MoPubActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity, com.mopub.mobileads.MraidActivity, com.applovin.adview.AppLovinInterstitialActivity]
+    0 : null
+
+com.facebook.ads.internal.util.i/void a(android.content.Context,android.net.Uri) : virtualinvoke $r0.<android.content.Context: void startActivity(android.content.Intent)>($r2)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : null
+
+com.facebook.ads.internal.util.i/void b(android.content.Context,android.net.Uri,java.lang.String) : virtualinvoke $r0.<android.content.Context: void startActivity(android.content.Intent)>($r3)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : null
+
+com.facebook.ads.internal.util.i/void b(android.content.Context,android.net.Uri,java.lang.String) : virtualinvoke $r0.<android.content.Context: void startActivity(android.content.Intent)>($r3)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : null
+
+com.facebook.internal.AttributionIdentifiers/com.facebook.internal.AttributionIdentifiers getAttributionIdentifiers(android.content.Context) : $r8 = virtualinvoke $r7.<android.content.ContentResolver: android.database.Cursor query(android.net.Uri,java.lang.String[],java.lang.String,java.lang.String[],java.lang.String)>($r2, $r1, null, null, null)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.google.android.gms.common.api.GoogleApiActivity, com.facebook.LoginActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : null
+
+com.facebook.internal.BundleJSONConverter/org.json.JSONObject convertToJSON(android.os.Bundle) : $r7 = virtualinvoke $r0.<android.os.Bundle: java.lang.Object get(java.lang.String)>($r8)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [(.*)]
+
+com.facebook.internal.NativeProtocol/java.util.TreeSet getAllAvailableProtocolVersionsForAppInfo(android.content.Context,com.facebook.internal.NativeProtocol$NativeAppInfo) : $r8 = virtualinvoke $r5.<android.content.ContentResolver: android.database.Cursor query(android.net.Uri,java.lang.String[],java.lang.String,java.lang.String[],java.lang.String)>($r6, $r3, null, null, null)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.facebook.internal.PlatformServiceClient/boolean start() : virtualinvoke $r1.<android.content.Context: boolean bindService(android.content.Intent,android.content.ServiceConnection,int)>($r2, $r0, 1)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.facebook.internal.Utility/android.net.Uri buildUri(java.lang.String,java.lang.String,android.os.Bundle) : $r6 = virtualinvoke $r0.<android.os.Bundle: java.lang.Object get(java.lang.String)>($r2)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [(.*)]
+
+com.facebook.widget.FacebookDialog/java.lang.String getEventName(android.content.Intent) : $r1 = virtualinvoke $r0.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("com.facebook.platform.protocol.PROTOCOL_ACTION")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [com.facebook.platform.protocol.PROTOCOL_ACTION]
+
+com.facebook.widget.FacebookDialog/java.lang.String getEventName(android.content.Intent) : $r2 = virtualinvoke $r0.<android.content.Intent: android.os.Bundle getBundleExtra(java.lang.String)>("com.facebook.platform.protocol.METHOD_ARGS")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [com.facebook.platform.protocol.METHOD_ARGS]
+
+com.facebook.widget.FacebookDialog/java.lang.String getEventName(android.content.Intent) : $r3 = virtualinvoke $r2.<android.os.Bundle: java.util.ArrayList getStringArrayList(java.lang.String)>("PHOTOS")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [PHOTOS]
+
+com.facebook.widget.FacebookDialog/java.lang.String getEventName(android.content.Intent) : $r4 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>("VIDEO")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [VIDEO]
+
+com.fuelpowered.lib.fuelsdk.fuelimpl.fuelimpl/boolean handleLocalMessage(android.content.Context,android.content.Intent,android.content.Intent) : $i1 = virtualinvoke $r4.<android.os.Bundle: int getInt(java.lang.String,int)>("number", 0)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver]
+    0 : [number]
+
+com.fuelpowered.lib.fuelsdk.fuelimpl.fuelimpl/boolean handleLocalMessage(android.content.Context,android.content.Intent,android.content.Intent) : $r10 = virtualinvoke $r4.<android.os.Bundle: java.lang.String getString(java.lang.String)>("title")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver]
+    0 : [title]
+
+com.fuelpowered.lib.fuelsdk.fuelimpl.fuelimpl/boolean handleLocalMessage(android.content.Context,android.content.Intent,android.content.Intent) : $r11 = virtualinvoke $r4.<android.os.Bundle: java.lang.String getString(java.lang.String)>("text")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver]
+    0 : [text]
+
+com.fuelpowered.lib.fuelsdk.fuelimpl.fuelimpl/boolean handleLocalMessage(android.content.Context,android.content.Intent,android.content.Intent) : $r6 = virtualinvoke $r4.<android.os.Bundle: java.lang.String getString(java.lang.String)>("product")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver]
+    0 : [product]
+
+com.fuelpowered.lib.fuelsdk.fuelimpl.fuelimpl/boolean handleLocalMessage(android.content.Context,android.content.Intent,android.content.Intent) : $r6 = virtualinvoke $r4.<android.os.Bundle: java.lang.String getString(java.lang.String)>("ticker")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver]
+    0 : [ticker]
+
+com.fuelpowered.lib.fuelsdk.fuelimpl.fuelstorage/int loadApplicationIconData(android.content.Context) : $i0 = virtualinvoke $r3.<android.os.Bundle: int getInt(java.lang.String)>("applicationIcon")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver]
+    0 : [applicationIcon]
+
+com.fuelpowered.lib.fuelsdk.fuelimpl.fuelstorage/int loadEnabledNotificationsMask(android.content.Context) : $i0 = virtualinvoke $r3.<android.os.Bundle: int getInt(java.lang.String)>("data")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver]
+    0 : [data]
+
+com.fuelpowered.lib.fuelsdk.fuelimpl.fuelstorage/int loadNotificationIcon(android.content.Context) : $i0 = virtualinvoke $r3.<android.os.Bundle: int getInt(java.lang.String)>("data")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver]
+    0 : [data]
+
+com.fuelpowered.lib.fuelsdk.fuelimpl.fuelstorage/java.lang.String loadApplicationLaunchActivityData(android.content.Context) : $r4 = virtualinvoke $r3.<android.os.Bundle: java.lang.String getString(java.lang.String)>("applicationLaunchActivity")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelmessageactivity]
+    0 : [applicationLaunchActivity]
+
+com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelmessageactivity/void onCreate(android.os.Bundle) : virtualinvoke $r0.<com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelmessageactivity: void startActivity(android.content.Intent)>($r2)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelmessageactivity]
+    0 : null
+
+com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelmessageutil/android.graphics.Bitmap getNotificationLargeIconBitmap(android.content.Context) : $z0 = virtualinvoke $r2.<android.os.Bundle: boolean getBoolean(java.lang.String)>("com.fuelpowered.notification.application.icon.disable")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver]
+    0 : [com.fuelpowered.notification.application.icon.disable]
+
+com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelmessageutil/boolean validateNotification(android.os.Bundle) : $r3 = virtualinvoke $r1.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r2)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelmessageactivity]
+    0 : [NULL-CONSTANT]
+
+com.fuelpowered.lib.propeller.JSONHelper/org.json.JSONObject toJSONObject(android.os.Bundle) : $r4 = virtualinvoke $r0.<android.os.Bundle: java.lang.Object get(java.lang.String)>($r5)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [(.*)]
+
+com.fuelpowered.lib.propeller.PropellerSDK/boolean handleDeepLinkData(android.content.Context,android.os.Bundle) : $r5 = virtualinvoke $r4.<android.os.Bundle: java.lang.Object get(java.lang.String)>("deepLink")
+Components: [com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver, com.fuelpowered.lib.propeller.PropellerSDKNotificationActivity]
+    0 : [deepLink]
+
+com.fuelpowered.lib.propeller.PropellerSDK/boolean handleLocalNotification(android.content.Context,android.content.Intent,android.content.Intent) : $i1 = virtualinvoke $r7.<android.os.Bundle: int getInt(java.lang.String,int)>("number", 0)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver]
+    0 : [number]
+
+com.fuelpowered.lib.propeller.PropellerSDK/boolean handleLocalNotification(android.content.Context,android.content.Intent,android.content.Intent) : $r10 = virtualinvoke $r7.<android.os.Bundle: java.lang.String getString(java.lang.String)>("ticker")
+Components: [com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver]
+    0 : [ticker]
+
+com.fuelpowered.lib.propeller.PropellerSDK/boolean handleLocalNotification(android.content.Context,android.content.Intent,android.content.Intent) : $r13 = virtualinvoke $r7.<android.os.Bundle: java.lang.String getString(java.lang.String)>("title")
+Components: [com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver]
+    0 : [title]
+
+com.fuelpowered.lib.propeller.PropellerSDK/boolean handleLocalNotification(android.content.Context,android.content.Intent,android.content.Intent) : $r14 = virtualinvoke $r7.<android.os.Bundle: java.lang.String getString(java.lang.String)>("text")
+Components: [com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver]
+    0 : [text]
+
+com.fuelpowered.lib.propeller.PropellerSDK/boolean validateNotification(android.content.Context,android.os.Bundle) : $r2 = virtualinvoke $r1.<android.os.Bundle: java.lang.String getString(java.lang.String)>("grantooId")
+Components: [com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver, com.fuelpowered.lib.propeller.PropellerSDKNotificationActivity]
+    0 : [grantooId]
+
+com.fuelpowered.lib.propeller.PropellerSDKActivity/boolean validateIntentExtras() : $i0 = virtualinvoke $r2.<android.os.Bundle: int getInt(java.lang.String,int)>($r3, -1)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [com.sega.sonicdash.intent_extra_psdk_volume_control_stream]
+
+com.fuelpowered.lib.propeller.PropellerSDKActivity/boolean validateIntentExtras() : $i0 = virtualinvoke $r2.<android.os.Bundle: int getInt(java.lang.String,int)>($r6, -1)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [com.sega.sonicdash.intent_extra_psdk_launch_action]
+
+com.fuelpowered.lib.propeller.PropellerSDKActivity/boolean validateIntentExtras() : $r12 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r6)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [com.sega.sonicdash.intent_extra_psdk_launch_orientation]
+
+com.fuelpowered.lib.propeller.PropellerSDKActivity/boolean validateIntentExtras() : $r7 = virtualinvoke $r2.<android.os.Bundle: android.os.Parcelable getParcelable(java.lang.String)>($r6)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [com.sega.sonicdash.intent_extra_psdk_url]
+
+com.fuelpowered.lib.propeller.PropellerSDKActivity/boolean validateIntentExtras() : $r9 = virtualinvoke $r2.<android.os.Bundle: android.os.Bundle getBundle(java.lang.String)>($r6)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [com.sega.sonicdash.intent_extra_psdk_launch_params]
+
+com.fuelpowered.lib.propeller.PropellerSDKActivity/boolean validateIntentExtras() : $r9 = virtualinvoke $r2.<android.os.Bundle: android.os.Bundle getBundle(java.lang.String)>($r6)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [com.sega.sonicdash.intent_extra_psdk_params]
+
+com.fuelpowered.lib.propeller.PropellerSDKActivity/void onStart() : virtualinvoke $r0.<com.fuelpowered.lib.propeller.PropellerSDKActivity: android.content.Intent registerReceiver(android.content.BroadcastReceiver,android.content.IntentFilter)>($r1, $r2)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [com.facebook.widget.LikeView$LikeControllerBroadcastReceiver, universal.tools.notifications.ScheduledNotificationsRestorer, com.facebook.ads.internal.adapters.q, com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver, com.google.firebase.iid.FirebaseInstanceIdService$1, com.tapdaq.sdk.adnetworks.adcolony.ACService$ServiceReceiver, com.google.firebase.iid.FirebaseInstanceIdReceiver, com.fuelpowered.lib.propeller.PropellerSDKActivity$8, android.support.v4.content.WakefulBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementReceiver, com.tapdaq.sdk.adnetworks.chartboost.CBService$ServiceReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessagereceiver, com.google.android.gms.gcm.GcmReceiver, com.facebook.ads.internal.DisplayAdController$c, com.facebook.FacebookBroadcastReceiver, com.hardlightstudio.dev.sonicdash.plugin.GcmBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver, com.mopub.mraid.RewardedPlayableBroadcastReceiver, com.mopub.mobileads.EventForwardingBroadcastReceiver, com.vungle.publisher.cc, com.google.firebase.iid.FirebaseInstanceIdInternalReceiver, com.tapdaq.sdk.adnetworks.applovin.ALService$ServiceReceiver, com.vungle.publisher.ur, com.tapdaq.sdk.ads.TDAdService$ServiceReceiver, com.appsflyer.MultipleInstallBroadcastReceiver, com.facebook.BoltsMeasurementEventListener, com.flurry.android.InstallReceiver, com.mopub.mobileads.RewardedVideoBroadcastReceiver, com.mopub.mobileads.BaseBroadcastReceiver, com.vungle.publisher.lv, com.facebook.UiLifecycleHelper$ActiveSessionBroadcastReceiver, com.google.android.gms.iid.InstanceIDListenerService$2, com.flurry.sdk.iw, universal.tools.notifications.AlarmBroadcastReceiver, com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver, com.adcolony.sdk.AdColonyPubServicesConReceiver, android.support.v4.media.TransportMediatorJellybeanMR2$3, com.appsflyer.SingleInstallBroadcastReceiver, com.facebook.internal.LikeActionController$4, com.facebook.internal.SessionTracker$ActiveSessionBroadcastReceiver, com.crashlytics.android.core.DevicePowerStateListener$1, com.tapdaq.sdk.listeners.TMListenerHandler$EventReceiver, com.crashlytics.android.core.DevicePowerStateListener$2, com.facebook.ads.NativeAd$b, com.facebook.ads.internal.adapters.v, com.tapjoy.TJAdUnitActivity$a]
+    1 : null
+
+com.fuelpowered.lib.propeller.PropellerSDKDynamicData/java.lang.Object value(android.content.Context) : $r4 = virtualinvoke $r3.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r4)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [DynamicsCorePath, TransactionAcknowledgementAutoDisconnectDelay, FuelDynamicsApiUrl, SyncUserValuesCooldown, TournamentApiUrl, RequestRetryDelaySubmitMatchResult, LoadingScreenTimeout, LocalizationData, SyncChallengeCountsCooldown, LoadingScreenColor, SyncTournamentInfoCooldown, AnalyticsDivisor, AnalyticsApiUrl, SocketIODefaultHeartbeatTimeout, CdnApiUrl, LoadingScreenLandscape, IgniteCorePath, FuelApiUrl, RequestRetryLimitSubmitMatchResult, MaxCacheAge, MaxCachedAnalyticsEvents, ChallengeApiUrl, OnlineSdkUrl, LoadingScreenPortrait, TransactionApiUrl]
+
+com.fuelpowered.lib.propeller.PropellerSDKNotificationActivity/void onCreate(android.os.Bundle) : virtualinvoke $r0.<com.fuelpowered.lib.propeller.PropellerSDKNotificationActivity: void startActivity(android.content.Intent)>($r2)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKNotificationActivity]
+    0 : null
+
+com.fuelpowered.lib.propeller.PropellerSDKResources/android.graphics.Bitmap getLoadingScreenImage(android.content.Context,com.fuelpowered.lib.propeller.PropellerSDKOrientation,int,int) : $r4 = virtualinvoke $r6.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r4)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [DynamicsCorePath, TransactionAcknowledgementAutoDisconnectDelay, FuelDynamicsApiUrl, SyncUserValuesCooldown, TournamentApiUrl, RequestRetryDelaySubmitMatchResult, LoadingScreenTimeout, LocalizationData, SyncChallengeCountsCooldown, LoadingScreenColor, SyncTournamentInfoCooldown, AnalyticsDivisor, AnalyticsApiUrl, SocketIODefaultHeartbeatTimeout, CdnApiUrl, LoadingScreenLandscape, IgniteCorePath, FuelApiUrl, RequestRetryLimitSubmitMatchResult, MaxCacheAge, MaxCachedAnalyticsEvents, ChallengeApiUrl, OnlineSdkUrl, LoadingScreenPortrait, TransactionApiUrl]
+
+com.fuelpowered.lib.propeller.PropellerSDKStorage/int loadApplicationIconData(android.content.Context) : $i0 = virtualinvoke $r2.<android.os.Bundle: int getInt(java.lang.String)>("applicationIcon")
+Components: [com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver]
+    0 : [applicationIcon]
+
+com.fuelpowered.lib.propeller.PropellerSDKStorage/int loadNotificationIcon(android.content.Context) : $i0 = virtualinvoke $r2.<android.os.Bundle: int getInt(java.lang.String)>("data")
+Components: [com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver]
+    0 : [data]
+
+com.fuelpowered.lib.propeller.PropellerSDKStorage/java.lang.String loadApplicationLaunchActivityData(android.content.Context) : $r3 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>("applicationLaunchActivity")
+Components: [com.fuelpowered.lib.propeller.PropellerSDKNotificationActivity]
+    0 : [applicationLaunchActivity]
+
+com.fuelpowered.lib.propeller.PropellerSDKUtil/android.graphics.Bitmap getNotificationLargeIconBitmap(android.content.Context) : $z0 = virtualinvoke $r1.<android.os.Bundle: boolean getBoolean(java.lang.String)>("com.fuelpowered.notification.application.icon.disable")
+Components: [com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver]
+    0 : [com.fuelpowered.notification.application.icon.disable]
+
+com.fuelpowered.lib.propeller.PropellerSDKUtil/boolean appendToParameterMap(com.fuelpowered.lib.turbomanage.httpclient.ParameterMap,android.os.Bundle) : $r6 = virtualinvoke $r1.<android.os.Bundle: java.lang.Object get(java.lang.String)>($r7)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKActivity]
+    0 : [(.*)]
+
+com.fuelpowered.lib.propeller.PropellerSDKUtil/java.util.Map toMap(android.os.Bundle) : $r5 = virtualinvoke $r0.<android.os.Bundle: java.lang.Object get(java.lang.String)>($r6)
+Components: [com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver, com.fuelpowered.lib.propeller.PropellerSDKActivity, com.fuelpowered.lib.propeller.PropellerSDKNotificationActivity]
+    0 : [(.*)]
+
+com.google.android.gms.ads.internal.client.zzl/boolean zza(android.app.Activity,java.lang.String) : $z0 = virtualinvoke $r2.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>($r1, 0)
+Components: [com.google.android.gms.ads.purchase.InAppPurchaseActivity, com.google.android.gms.ads.AdActivity]
+    0 : [com.google.android.gms.ads.internal.overlay.useClientJar, com.google.android.gms.ads.internal.purchase.useClientJar]
+
+com.google.android.gms.ads.internal.purchase.zzc/void zzqo() : $r14 = virtualinvoke $r10.<android.os.Bundle: java.util.ArrayList getStringArrayList(java.lang.String)>("INAPP_PURCHASE_ITEM_LIST")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [INAPP_PURCHASE_ITEM_LIST]
+
+com.google.android.gms.ads.internal.purchase.zzc/void zzqo() : $r15 = virtualinvoke $r10.<android.os.Bundle: java.util.ArrayList getStringArrayList(java.lang.String)>("INAPP_PURCHASE_DATA_LIST")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [INAPP_PURCHASE_DATA_LIST]
+
+com.google.android.gms.ads.internal.purchase.zzc/void zzqo() : $r16 = virtualinvoke $r10.<android.os.Bundle: java.util.ArrayList getStringArrayList(java.lang.String)>("INAPP_DATA_SIGNATURE_LIST")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [INAPP_DATA_SIGNATURE_LIST]
+
+com.google.android.gms.ads.internal.purchase.zzc/void zzqo() : $r8 = virtualinvoke $r10.<android.os.Bundle: java.lang.String getString(java.lang.String)>("INAPP_CONTINUATION_TOKEN")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [INAPP_CONTINUATION_TOKEN]
+
+com.google.android.gms.ads.internal.purchase.zze/void onServiceConnected(android.content.ComponentName,android.os.IBinder) : $r12 = virtualinvoke $r11.<android.os.Bundle: android.os.Parcelable getParcelable(java.lang.String)>("BUY_INTENT")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [BUY_INTENT]
+
+com.google.android.gms.ads.internal.purchase.zzi/int zzd(android.os.Bundle) : $r2 = virtualinvoke $r1.<android.os.Bundle: java.lang.Object get(java.lang.String)>("RESPONSE_CODE")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [RESPONSE_CODE]
+
+com.google.android.gms.ads.internal.purchase.zzi/java.lang.String zze(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("INAPP_PURCHASE_DATA")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [INAPP_PURCHASE_DATA]
+
+com.google.android.gms.ads.internal.purchase.zzi/void zzt(android.content.Context) : virtualinvoke $r1.<android.content.Context: boolean bindService(android.content.Intent,android.content.ServiceConnection,int)>($r3, $r4, 1)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.google.android.gms.ads.internal.util.client.zza/void zza(android.content.Context,java.lang.String,java.lang.String,android.os.Bundle,boolean,com.google.android.gms.ads.internal.util.client.zza$zza) : $r5 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r4)
+Components: [com.google.android.gms.ads.purchase.InAppPurchaseActivity, com.google.android.gms.ads.AdActivity]
+    0 : [(.*)]
+
+com.google.android.gms.common.api.GoogleApiActivity/void onCreate(android.os.Bundle) : $i0 = virtualinvoke $r1.<android.os.Bundle: int getInt(java.lang.String)>("resolution")
+Components: [com.google.android.gms.common.api.GoogleApiActivity]
+    0 : [resolution]
+
+com.google.android.gms.common.api.GoogleApiActivity/void zzapz() : $r4 = virtualinvoke $r3.<android.os.Bundle: java.lang.Object get(java.lang.String)>("error_code")
+Components: [com.google.android.gms.common.api.GoogleApiActivity]
+    0 : [error_code]
+
+com.google.android.gms.common.api.GoogleApiActivity/void zzapz() : $r4 = virtualinvoke $r3.<android.os.Bundle: java.lang.Object get(java.lang.String)>("pending_intent")
+Components: [com.google.android.gms.common.api.GoogleApiActivity]
+    0 : [pending_intent]
+
+com.google.android.gms.common.internal.zzaa/void zzci(android.content.Context) : $i0 = virtualinvoke $r2.<android.os.Bundle: int getInt(java.lang.String)>("com.google.android.gms.version")
+Components: [com.google.android.gms.ads.purchase.InAppPurchaseActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity, com.google.android.gms.ads.AdActivity]
+    0 : [com.google.android.gms.version]
+
+com.google.android.gms.common.internal.zzaa/void zzci(android.content.Context) : $r5 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>("com.google.app.id")
+Components: [com.google.android.gms.ads.purchase.InAppPurchaseActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity, com.google.android.gms.ads.AdActivity]
+    0 : [com.google.app.id]
+
+com.google.android.gms.common.stats.zzb/boolean zza(android.content.Context,java.lang.String,android.content.Intent,android.content.ServiceConnection,int) : $z0 = virtualinvoke $r1.<android.content.Context: boolean bindService(android.content.Intent,android.content.ServiceConnection,int)>($r3, $r4, $i0)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : null
+
+com.google.android.gms.common.stats.zzb/void zza(android.content.Context,java.lang.String,int,java.lang.String,java.lang.String,java.lang.String,java.lang.String) : virtualinvoke $r1.<android.content.Context: android.content.ComponentName startService(android.content.Intent)>($r10)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : null
+
+com.google.android.gms.common.zze/boolean zzbw(android.content.Context) : $r5 = virtualinvoke $r4.<android.os.Bundle: java.lang.String getString(java.lang.String)>("restricted_profile")
+Components: [com.google.android.gms.ads.purchase.InAppPurchaseActivity, com.hardlightstudio.dev.sonicdash.plugin.DashActivity, com.google.android.gms.ads.AdActivity]
+    0 : [restricted_profile]
+
+com.google.android.gms.gcm.GcmListenerService/java.lang.String zzp(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("google.message_id")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice]
+    0 : [google.message_id]
+
+com.google.android.gms.gcm.GcmListenerService/java.lang.String zzp(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("message_id")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice]
+    0 : [message_id]
+
+com.google.android.gms.gcm.GcmListenerService/void zzn(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("error")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice]
+    0 : [error]
+
+com.google.android.gms.gcm.GcmListenerService/void zzn(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("message_type")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice]
+    0 : [message_type]
+
+com.google.android.gms.gcm.GcmListenerService/void zzn(android.content.Intent) : $r3 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("google.message_id")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice]
+    0 : [google.message_id]
+
+com.google.android.gms.gcm.GcmListenerService/void zzo(android.content.Intent) : $r4 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>("from")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice]
+    0 : [from]
+
+com.google.android.gms.gcm.GoogleCloudMessaging/java.lang.String getMessageType(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("message_type")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService]
+    0 : [message_type]
+
+com.google.android.gms.gcm.zza/java.lang.String zzf(android.os.Bundle,java.lang.String) : $r1 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r1)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice]
+    0 : [(.*)]
+
+com.google.android.gms.gcm.zza/java.lang.String zzf(android.os.Bundle,java.lang.String) : $r2 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r1)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice]
+    0 : [gcm.n.e, gcm.n.color, gcm.n.body, gcm.n.icon, (.*), gcm.n.tag, gcm.n.sound2, gcm.n.title, gcm.n.click_action]
+
+com.google.android.gms.gcm.zza/void zzae(android.os.Bundle) : $r7 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r5)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice]
+    0 : [(.*)]
+
+com.google.android.gms.gcm.zza/void zzae(android.os.Bundle) : $r7 = virtualinvoke $r1.<android.os.Bundle: java.lang.String getString(java.lang.String)>("sound2")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageservice]
+    0 : [sound2]
+
+com.google.android.gms.iid.InstanceID/com.google.android.gms.iid.InstanceID zza(android.content.Context,android.os.Bundle) : $r4 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>("subtype")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [subtype]
+
+com.google.android.gms.iid.InstanceIDListenerService/int onStartCommand(android.content.Intent,int,int) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("from")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [from]
+
+com.google.android.gms.iid.InstanceIDListenerService/int onStartCommand(android.content.Intent,int,int) : $r5 = virtualinvoke $r1.<android.content.Intent: android.os.Parcelable getParcelableExtra(java.lang.String)>("GSF")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [GSF]
+
+com.google.android.gms.iid.InstanceIDListenerService/int onStartCommand(android.content.Intent,int,int) : virtualinvoke $r0.<com.google.android.gms.iid.InstanceIDListenerService: android.content.ComponentName startService(android.content.Intent)>($r6)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : null
+
+com.google.android.gms.iid.InstanceIDListenerService/void onCreate() : virtualinvoke $r0.<com.google.android.gms.iid.InstanceIDListenerService: android.content.Intent registerReceiver(android.content.BroadcastReceiver,android.content.IntentFilter,java.lang.String,android.os.Handler)>($r2, $r1, "com.google.android.c2dm.permission.RECEIVE", null)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [com.facebook.widget.LikeView$LikeControllerBroadcastReceiver, universal.tools.notifications.ScheduledNotificationsRestorer, com.facebook.ads.internal.adapters.q, com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver, com.google.firebase.iid.FirebaseInstanceIdService$1, com.tapdaq.sdk.adnetworks.adcolony.ACService$ServiceReceiver, com.google.firebase.iid.FirebaseInstanceIdReceiver, com.fuelpowered.lib.propeller.PropellerSDKActivity$8, android.support.v4.content.WakefulBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementReceiver, com.tapdaq.sdk.adnetworks.chartboost.CBService$ServiceReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessagereceiver, com.google.android.gms.gcm.GcmReceiver, com.facebook.ads.internal.DisplayAdController$c, com.facebook.FacebookBroadcastReceiver, com.hardlightstudio.dev.sonicdash.plugin.GcmBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver, com.mopub.mraid.RewardedPlayableBroadcastReceiver, com.mopub.mobileads.EventForwardingBroadcastReceiver, com.vungle.publisher.cc, com.google.firebase.iid.FirebaseInstanceIdInternalReceiver, com.tapdaq.sdk.adnetworks.applovin.ALService$ServiceReceiver, com.vungle.publisher.ur, com.tapdaq.sdk.ads.TDAdService$ServiceReceiver, com.appsflyer.MultipleInstallBroadcastReceiver, com.facebook.BoltsMeasurementEventListener, com.flurry.android.InstallReceiver, com.mopub.mobileads.RewardedVideoBroadcastReceiver, com.mopub.mobileads.BaseBroadcastReceiver, com.vungle.publisher.lv, com.facebook.UiLifecycleHelper$ActiveSessionBroadcastReceiver, com.google.android.gms.iid.InstanceIDListenerService$2, com.flurry.sdk.iw, universal.tools.notifications.AlarmBroadcastReceiver, com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver, com.adcolony.sdk.AdColonyPubServicesConReceiver, android.support.v4.media.TransportMediatorJellybeanMR2$3, com.appsflyer.SingleInstallBroadcastReceiver, com.facebook.internal.LikeActionController$4, com.facebook.internal.SessionTracker$ActiveSessionBroadcastReceiver, com.crashlytics.android.core.DevicePowerStateListener$1, com.tapdaq.sdk.listeners.TMListenerHandler$EventReceiver, com.crashlytics.android.core.DevicePowerStateListener$2, com.facebook.ads.NativeAd$b, com.facebook.ads.internal.adapters.v, com.tapjoy.TJAdUnitActivity$a]
+    1 : null
+    2 : [com.google.android.c2dm.permission.RECEIVE]
+
+com.google.android.gms.iid.InstanceIDListenerService/void zza(android.content.Context,com.google.android.gms.iid.zzd) : virtualinvoke $r0.<android.content.Context: android.content.ComponentName startService(android.content.Intent)>($r2)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : null
+
+com.google.android.gms.iid.InstanceIDListenerService/void zzdi(android.content.Context) : virtualinvoke $r0.<android.content.Context: android.content.ComponentName startService(android.content.Intent)>($r1)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : null
+
+com.google.android.gms.iid.InstanceIDListenerService/void zzn(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("subtype")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [subtype]
+
+com.google.android.gms.iid.InstanceIDListenerService/void zzn(android.content.Intent) : $r5 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>($r5)
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [CMD]
+
+com.google.android.gms.iid.InstanceIDListenerService/void zzn(android.content.Intent) : $r6 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("error")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [error]
+
+com.google.android.gms.iid.InstanceIDListenerService/void zzn(android.content.Intent) : $r6 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("from")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [from]
+
+com.google.android.gms.iid.InstanceIDListenerService/void zzn(android.content.Intent) : $r6 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("registration_id")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [registration_id]
+
+com.google.android.gms.iid.InstanceIDListenerService/void zzn(android.content.Intent) : $r6 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("unregistered")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [unregistered]
+
+com.google.android.gms.iid.zzc/void zzu(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("error")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [error]
+
+com.google.android.gms.iid.zzc/void zzv(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("unregistered")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [unregistered]
+
+com.google.android.gms.iid.zzc/void zzv(android.content.Intent) : $r3 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("registration_id")
+Components: [com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessageiidservice]
+    0 : [registration_id]
+
+com.google.android.gms.internal.zzkr/boolean zzad(android.content.Context) : virtualinvoke $r3.<android.content.Context: android.content.Intent registerReceiver(android.content.BroadcastReceiver,android.content.IntentFilter)>($r4, $r1)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [com.facebook.widget.LikeView$LikeControllerBroadcastReceiver, universal.tools.notifications.ScheduledNotificationsRestorer, com.facebook.ads.internal.adapters.q, com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver, com.google.firebase.iid.FirebaseInstanceIdService$1, com.tapdaq.sdk.adnetworks.adcolony.ACService$ServiceReceiver, com.google.firebase.iid.FirebaseInstanceIdReceiver, com.fuelpowered.lib.propeller.PropellerSDKActivity$8, android.support.v4.content.WakefulBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementReceiver, com.tapdaq.sdk.adnetworks.chartboost.CBService$ServiceReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessagereceiver, com.google.android.gms.gcm.GcmReceiver, com.facebook.ads.internal.DisplayAdController$c, com.facebook.FacebookBroadcastReceiver, com.hardlightstudio.dev.sonicdash.plugin.GcmBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver, com.mopub.mraid.RewardedPlayableBroadcastReceiver, com.mopub.mobileads.EventForwardingBroadcastReceiver, com.vungle.publisher.cc, com.google.firebase.iid.FirebaseInstanceIdInternalReceiver, com.tapdaq.sdk.adnetworks.applovin.ALService$ServiceReceiver, com.vungle.publisher.ur, com.tapdaq.sdk.ads.TDAdService$ServiceReceiver, com.appsflyer.MultipleInstallBroadcastReceiver, com.facebook.BoltsMeasurementEventListener, com.flurry.android.InstallReceiver, com.mopub.mobileads.RewardedVideoBroadcastReceiver, com.mopub.mobileads.BaseBroadcastReceiver, com.vungle.publisher.lv, com.facebook.UiLifecycleHelper$ActiveSessionBroadcastReceiver, com.google.android.gms.iid.InstanceIDListenerService$2, com.flurry.sdk.iw, universal.tools.notifications.AlarmBroadcastReceiver, com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver, com.adcolony.sdk.AdColonyPubServicesConReceiver, android.support.v4.media.TransportMediatorJellybeanMR2$3, com.appsflyer.SingleInstallBroadcastReceiver, com.facebook.internal.LikeActionController$4, com.facebook.internal.SessionTracker$ActiveSessionBroadcastReceiver, com.crashlytics.android.core.DevicePowerStateListener$1, com.tapdaq.sdk.listeners.TMListenerHandler$EventReceiver, com.crashlytics.android.core.DevicePowerStateListener$2, com.facebook.ads.NativeAd$b, com.facebook.ads.internal.adapters.v, com.tapjoy.TJAdUnitActivity$a]
+    1 : null
+
+com.google.android.gms.internal.zzkr/void zzb(android.content.Context,android.content.Intent) : virtualinvoke $r1.<android.content.Context: void startActivity(android.content.Intent)>($r2)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.google.android.gms.internal.zzkr/void zzb(android.content.Context,android.content.Intent) : virtualinvoke $r1.<android.content.Context: void startActivity(android.content.Intent)>($r2)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.google.android.gms.measurement.internal.zzu/void onReceive(android.content.Context,android.content.Intent) : $r8 = virtualinvoke $r2.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("referrer")
+Components: [com.google.android.gms.measurement.AppMeasurementReceiver, com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver]
+    0 : [referrer]
+
+com.google.firebase.iid.FirebaseInstanceId/void zza(android.content.Context,com.google.firebase.iid.zzg) : virtualinvoke $r0.<android.content.Context: void sendBroadcast(android.content.Intent)>($r2)
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : null
+
+com.google.firebase.iid.FirebaseInstanceId/void zzdi(android.content.Context) : virtualinvoke $r0.<android.content.Context: void sendBroadcast(android.content.Intent)>($r1)
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : null
+
+com.google.firebase.iid.FirebaseInstanceIdInternalReceiver/int zzi(android.content.Context,android.content.Intent) : $r3 = virtualinvoke $r0.<android.content.Context: android.content.ComponentName startService(android.content.Intent)>($r1)
+Components: [com.google.firebase.iid.FirebaseInstanceIdInternalReceiver, com.google.firebase.iid.FirebaseInstanceIdReceiver]
+    0 : null
+
+com.google.firebase.iid.FirebaseInstanceIdInternalReceiver/void onReceive(android.content.Context,android.content.Intent) : $r3 = virtualinvoke $r2.<android.content.Intent: android.os.Parcelable getParcelableExtra(java.lang.String)>("wrapped_intent")
+Components: [com.google.firebase.iid.FirebaseInstanceIdInternalReceiver]
+    0 : [wrapped_intent]
+
+com.google.firebase.iid.FirebaseInstanceIdReceiver/void onReceive(android.content.Context,android.content.Intent) : $r3 = virtualinvoke $r2.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("from")
+Components: [com.google.firebase.iid.FirebaseInstanceIdReceiver]
+    0 : [from]
+
+com.google.firebase.iid.FirebaseInstanceIdReceiver/void onReceive(android.content.Context,android.content.Intent) : $r3 = virtualinvoke $r2.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("gcm.rawData64")
+Components: [com.google.firebase.iid.FirebaseInstanceIdReceiver]
+    0 : [gcm.rawData64]
+
+com.google.firebase.iid.FirebaseInstanceIdService/boolean zzag(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("error")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [error]
+
+com.google.firebase.iid.FirebaseInstanceIdService/boolean zzag(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("registration_id")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [registration_id]
+
+com.google.firebase.iid.FirebaseInstanceIdService/java.lang.String zzai(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("subtype")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [subtype]
+
+com.google.firebase.iid.FirebaseInstanceIdService/void zza(com.google.firebase.iid.zzf,android.os.Bundle) : virtualinvoke $r0.<com.google.firebase.iid.FirebaseInstanceIdService: void sendOrderedBroadcast(android.content.Intent,java.lang.String)>($r3, "com.google.android.gtalkservice.permission.GTALK_SERVICE")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : null
+    1 : [com.google.android.gtalkservice.permission.GTALK_SERVICE]
+
+com.google.firebase.iid.FirebaseInstanceIdService/void zzah(android.content.Intent) : $r5 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("CMD")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [CMD]
+
+com.google.firebase.iid.FirebaseInstanceIdService/void zzah(android.content.Intent) : $r7 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("from")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [from]
+
+com.google.firebase.iid.FirebaseInstanceIdService/void zzah(android.content.Intent) : $r7 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("unregistered")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [unregistered]
+
+com.google.firebase.iid.FirebaseInstanceIdService/void zzd(android.content.Intent,java.lang.String) : virtualinvoke $r10.<android.content.Context: android.content.Intent registerReceiver(android.content.BroadcastReceiver,android.content.IntentFilter)>($r9, $r4)
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [com.facebook.widget.LikeView$LikeControllerBroadcastReceiver, universal.tools.notifications.ScheduledNotificationsRestorer, com.facebook.ads.internal.adapters.q, com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuellocalmessagereceiver, com.google.firebase.iid.FirebaseInstanceIdService$1, com.tapdaq.sdk.adnetworks.adcolony.ACService$ServiceReceiver, com.google.firebase.iid.FirebaseInstanceIdReceiver, com.fuelpowered.lib.propeller.PropellerSDKActivity$8, android.support.v4.content.WakefulBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementReceiver, com.tapdaq.sdk.adnetworks.chartboost.CBService$ServiceReceiver, com.fuelpowered.lib.fuelsdk.fuelmessaging.fuelcloudmessagereceiver, com.google.android.gms.gcm.GcmReceiver, com.facebook.ads.internal.DisplayAdController$c, com.facebook.FacebookBroadcastReceiver, com.hardlightstudio.dev.sonicdash.plugin.GcmBroadcastReceiver, com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver, com.mopub.mraid.RewardedPlayableBroadcastReceiver, com.mopub.mobileads.EventForwardingBroadcastReceiver, com.vungle.publisher.cc, com.google.firebase.iid.FirebaseInstanceIdInternalReceiver, com.tapdaq.sdk.adnetworks.applovin.ALService$ServiceReceiver, com.vungle.publisher.ur, com.tapdaq.sdk.ads.TDAdService$ServiceReceiver, com.appsflyer.MultipleInstallBroadcastReceiver, com.facebook.BoltsMeasurementEventListener, com.flurry.android.InstallReceiver, com.mopub.mobileads.RewardedVideoBroadcastReceiver, com.mopub.mobileads.BaseBroadcastReceiver, com.vungle.publisher.lv, com.facebook.UiLifecycleHelper$ActiveSessionBroadcastReceiver, com.google.android.gms.iid.InstanceIDListenerService$2, com.flurry.sdk.iw, universal.tools.notifications.AlarmBroadcastReceiver, com.fuelpowered.lib.propeller.PropellerSDKLocalNotificationReceiver, com.adcolony.sdk.AdColonyPubServicesConReceiver, android.support.v4.media.TransportMediatorJellybeanMR2$3, com.appsflyer.SingleInstallBroadcastReceiver, com.facebook.internal.LikeActionController$4, com.facebook.internal.SessionTracker$ActiveSessionBroadcastReceiver, com.crashlytics.android.core.DevicePowerStateListener$1, com.tapdaq.sdk.listeners.TMListenerHandler$EventReceiver, com.crashlytics.android.core.DevicePowerStateListener$2, com.facebook.ads.NativeAd$b, com.facebook.ads.internal.adapters.v, com.tapjoy.TJAdUnitActivity$a]
+    1 : null
+
+com.google.firebase.iid.FirebaseInstanceIdService/void zzet(android.content.Context) : virtualinvoke $r0.<android.content.Context: void sendBroadcast(android.content.Intent)>($r4)
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : null
+
+com.google.firebase.iid.zzd/com.google.firebase.iid.zzd zzb(android.content.Context,android.os.Bundle) : $r4 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>("subtype")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [subtype]
+
+com.google.firebase.iid.zzd/java.lang.String getToken(java.lang.String,java.lang.String,android.os.Bundle) : $r3 = virtualinvoke $r5.<android.os.Bundle: java.lang.String getString(java.lang.String)>("ttl")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [ttl]
+
+com.google.firebase.iid.zzd/java.lang.String getToken(java.lang.String,java.lang.String,android.os.Bundle) : $r8 = virtualinvoke $r5.<android.os.Bundle: java.lang.String getString(java.lang.String)>("type")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [type]
+
+com.google.firebase.iid.zzf/java.lang.String zzt(android.content.Intent) : $r4 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("error")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [error]
+
+com.google.firebase.iid.zzf/java.lang.String zzt(android.content.Intent) : $r4 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("registration_id")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [registration_id]
+
+com.google.firebase.iid.zzf/java.lang.String zzt(android.content.Intent) : $r5 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("unregistered")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [unregistered]
+
+com.google.firebase.iid.zzf/void zzb(android.content.Intent,java.lang.String) : virtualinvoke $r7.<android.content.Context: android.content.ComponentName startService(android.content.Intent)>($r1)
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : null
+
+com.google.firebase.iid.zzf/void zzb(android.content.Intent,java.lang.String) : virtualinvoke $r7.<android.content.Context: android.content.ComponentName startService(android.content.Intent)>($r1)
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : null
+
+com.google.firebase.iid.zzf/void zzu(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("error")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [error]
+
+com.google.firebase.iid.zzf/void zzv(android.content.Intent) : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("unregistered")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [unregistered]
+
+com.google.firebase.iid.zzf/void zzv(android.content.Intent) : $r3 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("registration_id")
+Components: [com.google.firebase.iid.FirebaseInstanceIdService]
+    0 : [registration_id]
+
+com.hardlightstudio.dev.sonicdash.plugin.DashActivity/void onCreate(android.os.Bundle) : $r13 = virtualinvoke $r4.<android.os.Bundle: java.lang.String getString(java.lang.String)>("BuildType")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [BuildType]
+
+com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService/void analyzeIntent(android.content.Context,android.content.Intent) : $r10 = virtualinvoke $r6.<android.os.Bundle: java.lang.String getString(java.lang.String)>("launch")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService]
+    0 : [launch]
+
+com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService/void analyzeIntent(android.content.Context,android.content.Intent) : $r10 = virtualinvoke $r6.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r10)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService]
+    0 : [(.*)]
+
+com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService/void analyzeIntent(android.content.Context,android.content.Intent) : $r12 = virtualinvoke $r6.<android.os.Bundle: java.lang.String getString(java.lang.String)>("mid")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService]
+    0 : [mid]
+
+com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService/void analyzeIntent(android.content.Context,android.content.Intent) : $r13 = virtualinvoke $r6.<android.os.Bundle: java.lang.String getString(java.lang.String)>("alert")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService]
+    0 : [alert]
+
+com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService/void analyzeIntent(android.content.Context,android.content.Intent) : $r13 = virtualinvoke $r6.<android.os.Bundle: java.lang.String getString(java.lang.String)>("content-available")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService]
+    0 : [content-available]
+
+com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService/void analyzeIntent(android.content.Context,android.content.Intent) : $r16 = virtualinvoke $r6.<android.os.Bundle: java.lang.String getString(java.lang.String)>("badge")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService]
+    0 : [badge]
+
+com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService/void onHandleIntent(android.content.Intent) : $r6 = virtualinvoke $r3.<android.os.Bundle: java.lang.String getString(java.lang.String)>("alert")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.GcmIntentService]
+    0 : [alert]
+
+com.hardlightstudio.dev.sonicdash.plugin.playutils.HLBillingHelper/boolean HandleActivityResult(int,int,android.content.Intent) : $r8 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("INAPP_PURCHASE_DATA")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [INAPP_PURCHASE_DATA]
+
+com.hardlightstudio.dev.sonicdash.plugin.playutils.HLBillingHelper/boolean HandleActivityResult(int,int,android.content.Intent) : $r9 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("INAPP_DATA_SIGNATURE")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [INAPP_DATA_SIGNATURE]
+
+com.hardlightstudio.dev.sonicdash.plugin.playutils.HLBillingHelper/int getResponseCodeFromIntent(android.content.Intent) : $r4 = virtualinvoke $r3.<android.os.Bundle: java.lang.Object get(java.lang.String)>("RESPONSE_CODE")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [RESPONSE_CODE]
+
+com.hardlightstudio.dev.sonicdash.plugin.playutils.HLBillingHelper/void startSetup(com.hardlightstudio.dev.sonicdash.plugin.playutils.HLBillingHelper$OnIabSetupFinishedListener) : virtualinvoke $r7.<android.content.Context: boolean bindService(android.content.Intent,android.content.ServiceConnection,int)>($r6, $r5, 1)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : null
+
+com.hardlightstudio.dev.sonicdash.plugin.push.PnoteUtil/void registerIntent(android.app.Activity,android.content.Intent) : $r3 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("launch")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [launch]
+
+com.hardlightstudio.dev.sonicdash.plugin.push.PnoteUtil/void registerIntent(android.app.Activity,android.content.Intent) : $r3 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("mid")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [mid]
+
+com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver/void onReceive(android.content.Context,android.content.Intent) : $l2 = virtualinvoke $r6.<android.os.Bundle: long getLong(java.lang.String)>("imidts")
+Components: [com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver]
+    0 : [imidts]
+
+com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver/void onReceive(android.content.Context,android.content.Intent) : $r10 = virtualinvoke $r6.<android.os.Bundle: java.lang.String getString(java.lang.String)>("appendedid")
+Components: [com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver]
+    0 : [appendedid]
+
+com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver/void onReceive(android.content.Context,android.content.Intent) : $r7 = virtualinvoke $r6.<android.os.Bundle: java.lang.String getString(java.lang.String)>("appid")
+Components: [com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver]
+    0 : [appid]
+
+com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver/void onReceive(android.content.Context,android.content.Intent) : $r9 = virtualinvoke $r6.<android.os.Bundle: java.lang.String getString(java.lang.String)>("imid")
+Components: [com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver]
+    0 : [imid]
+
+com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver/void onReceive(android.content.Context,android.content.Intent) : virtualinvoke $r1.<android.content.Context: void sendBroadcast(android.content.Intent)>($r4)
+Components: [com.inmobi.commons.core.utilities.uid.ImIdShareBroadCastReceiver]
+    0 : null
+
+com.inmobi.rendering.InMobiAdActivity/void onCreate(android.os.Bundle) : $r18 = virtualinvoke $r6.<android.content.Intent: java.lang.String[] getStringArrayExtra(java.lang.String)>("permissions")
+Components: [com.inmobi.rendering.InMobiAdActivity]
+    0 : [permissions]
+
+com.inmobi.rendering.InMobiAdActivity/void onCreate(android.os.Bundle) : $r7 = virtualinvoke $r6.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("com.inmobi.rendering.InMobiAdActivity.IN_APP_BROWSER_URL")
+Components: [com.inmobi.rendering.InMobiAdActivity]
+    0 : [com.inmobi.rendering.InMobiAdActivity.IN_APP_BROWSER_URL]
+
+com.inmobi.rendering.InMobiAdActivity/void onCreate(android.os.Bundle) : $z0 = virtualinvoke $r6.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("com.inmobi.rendering.InMobiAdActivity.EXTRA_AD_ACTIVITY_IS_FULL_SCREEN", 0)
+Components: [com.inmobi.rendering.InMobiAdActivity]
+    0 : [com.inmobi.rendering.InMobiAdActivity.EXTRA_AD_ACTIVITY_IS_FULL_SCREEN]
+
+com.inmobi.rendering.InMobiAdActivity/void onCreate(android.os.Bundle) : virtualinvoke $r0.<com.inmobi.rendering.InMobiAdActivity: void startActivityForResult(android.content.Intent,int)>($r6, $i0)
+Components: [com.inmobi.rendering.InMobiAdActivity]
+    0 : null
+
+com.mopub.common.MoPubBrowser/void initializeWebView() : $r6 = virtualinvoke $r5.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("URL")
+Components: [com.mopub.common.MoPubBrowser]
+    0 : [URL]
+
+com.mopub.common.MoPubBrowser/void initializeWebView() : $r6 = virtualinvoke $r5.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("mopub-dsp-creative-id")
+Components: [com.mopub.common.MoPubBrowser]
+    0 : [mopub-dsp-creative-id]
+
+com.mopub.mobileads.BaseInterstitialActivity/com.mopub.common.AdReport getAdReportFromIntent(android.content.Intent) : $r2 = virtualinvoke $r0.<android.content.Intent: java.io.Serializable getSerializableExtra(java.lang.String)>("mopub-intent-ad-report")
+Components: [com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : [mopub-intent-ad-report]
+
+com.mopub.mobileads.MoPubActivity/android.view.View getAdView() : $r4 = virtualinvoke $r3.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("Redirect-Url")
+Components: [com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : [Redirect-Url]
+
+com.mopub.mobileads.MoPubActivity/android.view.View getAdView() : $r5 = virtualinvoke $r3.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("Clickthrough-Url")
+Components: [com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : [Clickthrough-Url]
+
+com.mopub.mobileads.MoPubActivity/android.view.View getAdView() : $r6 = virtualinvoke $r3.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("Html-Response-Body")
+Components: [com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : [Html-Response-Body]
+
+com.mopub.mobileads.MoPubActivity/android.view.View getAdView() : $z0 = virtualinvoke $r3.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("Scrollable", 0)
+Components: [com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : [Scrollable]
+
+com.mopub.mobileads.MoPubActivity/void onCreate(android.os.Bundle) : $r3 = virtualinvoke $r2.<android.content.Intent: java.io.Serializable getSerializableExtra(java.lang.String)>("com_mopub_orientation")
+Components: [com.mopub.mobileads.MoPubActivity]
+    0 : [com_mopub_orientation]
+
+com.mopub.mobileads.MraidActivity/android.view.View getAdView() : $r8 = virtualinvoke $r7.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("Html-Response-Body")
+Components: [com.mopub.mobileads.MoPubActivity, com.mopub.mobileads.MraidActivity]
+    0 : [Html-Response-Body]
+
+com.mopub.mobileads.MraidVideoPlayerActivity/com.mopub.mobileads.BaseVideoViewController createVideoViewController(android.os.Bundle) : $r6 = virtualinvoke $r5.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("video_view_class_name")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [video_view_class_name]
+
+com.mopub.mobileads.VastVideoViewController/void <init>(android.app.Activity,android.os.Bundle,android.os.Bundle,long,com.mopub.mobileads.BaseVideoViewController$BaseVideoViewControllerListener) : $i1 = virtualinvoke $r3.<android.os.Bundle: int getInt(java.lang.String,int)>("current_position", -1)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [current_position]
+
+com.mopub.mobileads.VastVideoViewController/void <init>(android.app.Activity,android.os.Bundle,android.os.Bundle,long,com.mopub.mobileads.BaseVideoViewController$BaseVideoViewControllerListener) : $r11 = virtualinvoke $r3.<android.os.Bundle: java.io.Serializable getSerializable(java.lang.String)>("resumed_vast_config")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [resumed_vast_config]
+
+com.mopub.mobileads.VastVideoViewController/void <init>(android.app.Activity,android.os.Bundle,android.os.Bundle,long,com.mopub.mobileads.BaseVideoViewController$BaseVideoViewControllerListener) : $r12 = virtualinvoke $r2.<android.os.Bundle: java.io.Serializable getSerializable(java.lang.String)>("vast_video_config")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [vast_video_config]
+
+com.mopub.mraid.MraidVideoViewController/void <init>(android.content.Context,android.os.Bundle,android.os.Bundle,com.mopub.mobileads.BaseVideoViewController$BaseVideoViewControllerListener) : $r8 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>("video_url")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [video_url]
+
+com.mopub.nativeads.NativeVideoViewController/void <init>(android.content.Context,android.os.Bundle,android.os.Bundle,com.mopub.mobileads.BaseVideoViewController$BaseVideoViewControllerListener) : $r8 = virtualinvoke $r2.<android.os.Bundle: java.lang.Object get(java.lang.String)>("native_vast_video_config")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [native_vast_video_config]
+
+com.mopub.nativeads.NativeVideoViewController/void <init>(android.content.Context,android.os.Bundle,android.os.Bundle,com.mopub.mobileads.BaseVideoViewController$BaseVideoViewControllerListener,com.mopub.nativeads.NativeFullScreenVideoView) : $r7 = virtualinvoke $r2.<android.os.Bundle: java.lang.Object get(java.lang.String)>("native_vast_video_config")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [native_vast_video_config]
+
+com.mopub.nativeads.NativeVideoViewController/void <init>(android.content.Context,android.os.Bundle,android.os.Bundle,com.mopub.mobileads.BaseVideoViewController$BaseVideoViewControllerListener,com.mopub.nativeads.NativeFullScreenVideoView) : $r7 = virtualinvoke $r2.<android.os.Bundle: java.lang.Object get(java.lang.String)>("native_video_id")
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : [native_video_id]
+
+com.supersonicads.sdk.controller.ControllerActivity/void initOrientationState() : $r2 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("orientation_set_flag")
+Components: [com.supersonicads.sdk.controller.ControllerActivity, com.supersonicads.sdk.controller.InterstitialActivity]
+    0 : [orientation_set_flag]
+
+com.supersonicads.sdk.controller.ControllerActivity/void onCreate(android.os.Bundle) : $r12 = virtualinvoke $r1.<android.os.Bundle: android.os.Parcelable getParcelable(java.lang.String)>("state")
+Components: [com.supersonicads.sdk.controller.ControllerActivity, com.supersonicads.sdk.controller.InterstitialActivity]
+    0 : [state]
+
+com.supersonicads.sdk.controller.ControllerActivity/void onCreate(android.os.Bundle) : $r5 = virtualinvoke $r8.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("productType")
+Components: [com.supersonicads.sdk.controller.ControllerActivity, com.supersonicads.sdk.controller.InterstitialActivity]
+    0 : [productType]
+
+com.supersonicads.sdk.controller.ControllerActivity/void onCreate(android.os.Bundle) : $z0 = virtualinvoke $r8.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("immersive", 0)
+Components: [com.supersonicads.sdk.controller.ControllerActivity, com.supersonicads.sdk.controller.InterstitialActivity]
+    0 : [immersive]
+
+com.supersonicads.sdk.controller.OpenUrlActivity/void onCreate(android.os.Bundle) : $r8 = virtualinvoke $r4.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r8)
+Components: [com.supersonicads.sdk.controller.OpenUrlActivity]
+    0 : [external_url]
+
+com.supersonicads.sdk.controller.OpenUrlActivity/void onCreate(android.os.Bundle) : $z0 = virtualinvoke $r4.<android.os.Bundle: boolean getBoolean(java.lang.String)>($r8)
+Components: [com.supersonicads.sdk.controller.OpenUrlActivity]
+    0 : [secondary_web_view]
+
+com.supersonicads.sdk.controller.OpenUrlActivity/void onCreate(android.os.Bundle) : $z0 = virtualinvoke $r7.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("immersive", 0)
+Components: [com.supersonicads.sdk.controller.OpenUrlActivity]
+    0 : [immersive]
+
+com.tapdaq.sdk.TMInterstitialActivity$ClickAd/void onClick(android.view.View) : virtualinvoke $r4.<com.tapdaq.sdk.TMInterstitialActivity: void startActivity(android.content.Intent)>($r7)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.tapdaq.sdk.TMInterstitialActivity]
+    0 : null
+
+com.tapdaq.sdk.TMInterstitialActivity/void onCreate(android.os.Bundle) : $r7 = virtualinvoke $r6.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("Ad")
+Components: [com.tapdaq.sdk.TMInterstitialActivity]
+    0 : [Ad]
+
+com.tapdaq.sdk.TMInterstitialActivity/void onCreate(android.os.Bundle) : $r8 = virtualinvoke $r6.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("Tag")
+Components: [com.tapdaq.sdk.TMInterstitialActivity]
+    0 : [Tag]
+
+com.tapdaq.sdk.TMMoreAppsActivity/void onCreate(android.os.Bundle) : $r6 = virtualinvoke $r5.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("CONFIG")
+Components: [com.tapdaq.sdk.TMMoreAppsActivity]
+    0 : [CONFIG]
+
+com.tapdaq.sdk.TMNativeAd/void triggerClick(android.content.Context) : virtualinvoke $r1.<android.content.Context: void startActivity(android.content.Intent)>($r7)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.tapdaq.sdk.TMNativeAd/void triggerClick(android.content.Context) : virtualinvoke $r1.<android.content.Context: void startActivity(android.content.Intent)>($r7)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.tapdaq.sdk.TMNativeAd/void triggerClick(android.content.Context) : virtualinvoke $r1.<android.content.Context: void startActivity(android.content.Intent)>($r7)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.tapdaq.sdk.TMTestActivity$OnClickShowNativeAd/void onClick(android.view.View) : virtualinvoke $r9.<com.tapdaq.sdk.TMTestActivity: void startActivity(android.content.Intent)>($r2)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity, com.tapdaq.sdk.TMTestActivity]
+    0 : null
+
+com.tapdaq.sdk.TMTestActivity/void restoreActivity(android.os.Bundle) : $r5 = virtualinvoke $r1.<android.os.Bundle: java.lang.String getString(java.lang.String)>("Adapter")
+Components: [com.tapdaq.sdk.TMTestActivity]
+    0 : [Adapter]
+
+com.tapdaq.sdk.TMTestActivity/void restoreActivity(android.os.Bundle) : $r5 = virtualinvoke $r1.<android.os.Bundle: java.lang.String getString(java.lang.String)>("DebugData")
+Components: [com.tapdaq.sdk.TMTestActivity]
+    0 : [DebugData]
+
+com.tapdaq.sdk.TMTestActivity/void restoreActivity(android.os.Bundle) : $r5 = virtualinvoke $r1.<android.os.Bundle: java.lang.String getString(java.lang.String)>("Layout")
+Components: [com.tapdaq.sdk.TMTestActivity]
+    0 : [Layout]
+
+com.tapdaq.sdk.TMTestNativeActivity/void onCreate(android.os.Bundle) : $r9 = virtualinvoke $r11.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("Ad")
+Components: [com.tapdaq.sdk.TMTestNativeActivity]
+    0 : [Ad]
+
+com.tapdaq.sdk.adnetworks.adcolony.ACVideoActivity/void ShowWebActivity(boolean) : virtualinvoke $r0.<com.tapdaq.sdk.adnetworks.adcolony.ACVideoActivity: void startActivity(android.content.Intent)>($r1)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.tapdaq.sdk.adnetworks.adcolony.ACWebActivity$OnClickReplay/void onClick(android.view.View) : virtualinvoke $r4.<com.tapdaq.sdk.adnetworks.adcolony.ACWebActivity: void startActivity(android.content.Intent)>($r3)
+Components: [com.mopub.mobileads.MraidVideoPlayerActivity]
+    0 : null
+
+com.tapjoy.TJAdUnitActivity$a/void onReceive(android.content.Context,android.content.Intent) : $z0 = virtualinvoke $r2.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("noConnectivity", 0)
+Components: [com.tapjoy.TJAdUnitActivity$a]
+    0 : [(.*)]
+
+com.tapjoy.TJAdUnitActivity/void onActivityResult(int,int,android.content.Intent) : $r5 = virtualinvoke $r1.<android.content.Intent: java.io.Serializable getSerializableExtra(java.lang.String)>("placement_data")
+Components: [com.tapjoy.TJAdUnitActivity]
+    0 : [placement_data]
+
+com.tapjoy.TJAdUnitActivity/void onCreate(android.os.Bundle) : $r8 = virtualinvoke $r5.<android.os.Bundle: java.io.Serializable getSerializable(java.lang.String)>("ad_unit_bundle")
+Components: [com.tapjoy.TJAdUnitActivity]
+    0 : [ad_unit_bundle]
+
+com.tapjoy.TJAdUnitActivity/void onCreate(android.os.Bundle) : $r8 = virtualinvoke $r5.<android.os.Bundle: java.io.Serializable getSerializable(java.lang.String)>("placement_data")
+Components: [com.tapjoy.TJAdUnitActivity]
+    0 : [placement_data]
+
+com.tapjoy.TJAdUnitActivity/void onCreate(android.os.Bundle) : $r8 = virtualinvoke $r5.<android.os.Bundle: java.io.Serializable getSerializable(java.lang.String)>("placement_data")
+Components: [com.tapjoy.TJAdUnitActivity]
+    0 : [placement_data]
+
+com.tapjoy.TJAdUnitActivity/void onCreate(android.os.Bundle) : virtualinvoke $r0.<com.tapjoy.TJAdUnitActivity: android.content.Intent registerReceiver(android.content.BroadcastReceiver,android.content.IntentFilter)>($r15, $r2)
+Components: [com.tapjoy.TJAdUnitActivity]
+    0 : [com.tapjoy.TJAdUnitActivity$a]
+    1 : null
+
+com.tapjoy.TJContentActivity/boolean a(android.content.Intent) : $r3 = virtualinvoke $r1.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("com.tapjoy.internal.content.producer.id")
+Components: [com.tapjoy.TJContentActivity]
+    0 : [com.tapjoy.internal.content.producer.id]
+
+com.tapjoy.TJContentActivity/boolean a(android.content.Intent) : $z0 = virtualinvoke $r1.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("com.tapjoy.internal.content.fullscreen", 0)
+Components: [com.tapjoy.TJContentActivity]
+    0 : [com.tapjoy.internal.content.fullscreen]
+
+com.tapjoy.mraid.util.Utils/java.lang.String getData(java.lang.String,android.os.Bundle) : $r1 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>($r1)
+Components: [com.tapjoy.mraid.view.ActionHandler]
+    0 : [expand_url]
+
+com.tapjoy.mraid.view.ActionHandler/com.tapjoy.mraid.util.MraidPlayer a(android.os.Bundle,com.tapjoy.mraid.view.MraidView$Action) : $r6 = virtualinvoke $r1.<android.os.Bundle: android.os.Parcelable getParcelable(java.lang.String)>("expand_dimensions")
+Components: [com.tapjoy.mraid.view.ActionHandler]
+    0 : [expand_dimensions]
+
+com.tapjoy.mraid.view.ActionHandler/com.tapjoy.mraid.util.MraidPlayer a(android.os.Bundle,com.tapjoy.mraid.view.MraidView$Action) : $r6 = virtualinvoke $r1.<android.os.Bundle: android.os.Parcelable getParcelable(java.lang.String)>("player_properties")
+Components: [com.tapjoy.mraid.view.ActionHandler]
+    0 : [player_properties]
+
+com.tapjoy.mraid.view.ActionHandler/void onCreate(android.os.Bundle) : $r6 = virtualinvoke $r3.<android.os.Bundle: java.lang.String getString(java.lang.String)>("action")
+Components: [com.tapjoy.mraid.view.ActionHandler]
+    0 : [action]
+
+com.tapjoy.mraid.view.Browser/void onCreate(android.os.Bundle) : $r21 = virtualinvoke $r13.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("extra_url")
+Components: [com.tapjoy.mraid.view.Browser]
+    0 : [extra_url]
+
+com.tapjoy.mraid.view.Browser/void onCreate(android.os.Bundle) : $z0 = virtualinvoke $r13.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("open_show_back", 1)
+Components: [com.tapjoy.mraid.view.Browser]
+    0 : [open_show_back]
+
+com.tapjoy.mraid.view.Browser/void onCreate(android.os.Bundle) : $z0 = virtualinvoke $r13.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("open_show_forward", 1)
+Components: [com.tapjoy.mraid.view.Browser]
+    0 : [open_show_forward]
+
+com.tapjoy.mraid.view.Browser/void onCreate(android.os.Bundle) : $z0 = virtualinvoke $r13.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("open_show_refresh", 1)
+Components: [com.tapjoy.mraid.view.Browser]
+    0 : [open_show_refresh]
+
+com.unity3d.ads.adunit.AdUnitActivity/void onCreate(android.os.Bundle) : $i0 = virtualinvoke $r1.<android.os.Bundle: int getInt(java.lang.String,int)>("activityId", -1)
+Components: [com.unity3d.ads.adunit.AdUnitSoftwareActivity, com.unity3d.ads.adunit.AdUnitActivity]
+    0 : [activityId]
+
+com.unity3d.ads.adunit.AdUnitActivity/void onCreate(android.os.Bundle) : $i0 = virtualinvoke $r1.<android.os.Bundle: int getInt(java.lang.String,int)>("orientation", -1)
+Components: [com.unity3d.ads.adunit.AdUnitSoftwareActivity, com.unity3d.ads.adunit.AdUnitActivity]
+    0 : [orientation]
+
+com.unity3d.ads.adunit.AdUnitActivity/void onCreate(android.os.Bundle) : $i0 = virtualinvoke $r1.<android.os.Bundle: int getInt(java.lang.String,int)>("systemUiVisibility", 0)
+Components: [com.unity3d.ads.adunit.AdUnitSoftwareActivity, com.unity3d.ads.adunit.AdUnitActivity]
+    0 : [systemUiVisibility]
+
+com.unity3d.ads.adunit.AdUnitActivity/void onCreate(android.os.Bundle) : $r8 = virtualinvoke $r1.<android.os.Bundle: java.lang.String[] getStringArray(java.lang.String)>("views")
+Components: [com.unity3d.ads.adunit.AdUnitSoftwareActivity, com.unity3d.ads.adunit.AdUnitActivity]
+    0 : [views]
+
+com.unity3d.ads.adunit.AdUnitActivity/void onCreate(android.os.Bundle) : $r8 = virtualinvoke $r7.<android.content.Intent: java.lang.String[] getStringArrayExtra(java.lang.String)>("views")
+Components: [com.unity3d.ads.adunit.AdUnitSoftwareActivity, com.unity3d.ads.adunit.AdUnitActivity]
+    0 : [views]
+
+com.unity3d.ads.adunit.AdUnitActivity/void onCreate(android.os.Bundle) : $r9 = virtualinvoke $r1.<android.os.Bundle: java.util.ArrayList getIntegerArrayList(java.lang.String)>("keyEvents")
+Components: [com.unity3d.ads.adunit.AdUnitSoftwareActivity, com.unity3d.ads.adunit.AdUnitActivity]
+    0 : [keyEvents]
+
+com.unity3d.ads.adunit.AdUnitActivity/void onCreate(android.os.Bundle) : $r9 = virtualinvoke $r7.<android.content.Intent: java.util.ArrayList getIntegerArrayListExtra(java.lang.String)>("keyEvents")
+Components: [com.unity3d.ads.adunit.AdUnitSoftwareActivity, com.unity3d.ads.adunit.AdUnitActivity]
+    0 : [keyEvents]
+
+com.unity3d.ads.adunit.AdUnitActivity/void onCreate(android.os.Bundle) : $z0 = virtualinvoke $r1.<android.os.Bundle: boolean getBoolean(java.lang.String)>("keepScreenOn")
+Components: [com.unity3d.ads.adunit.AdUnitSoftwareActivity, com.unity3d.ads.adunit.AdUnitActivity]
+    0 : [keepScreenOn]
+
+com.unity3d.player.UnityPlayer/void j() : $z0 = virtualinvoke $r3.<android.os.Bundle: boolean getBoolean(java.lang.String)>("useObb")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [useObb]
+
+com.unity3d.player.UnityPlayer/void j() : $z0 = virtualinvoke $r3.<android.os.Bundle: boolean getBoolean(java.lang.String)>($r5)
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [NULL-CONSTANT, (.*)]
+
+com.vungle.publisher.FullScreenAdActivity/void onCreate(android.os.Bundle) : $r12 = virtualinvoke $r11.<android.content.Intent: android.os.Bundle getBundleExtra(java.lang.String)>("adConfig")
+Components: [com.vungle.publisher.VideoFullScreenAdActivity, com.vungle.publisher.MraidFullScreenAdActivity]
+    0 : [adConfig]
+
+com.vungle.publisher.FullScreenAdActivity/void onCreate(android.os.Bundle) : $r13 = virtualinvoke $r12.<android.os.Bundle: android.os.Parcelable getParcelable(java.lang.String)>("adConfig")
+Components: [com.vungle.publisher.VideoFullScreenAdActivity, com.vungle.publisher.MraidFullScreenAdActivity]
+    0 : [adConfig]
+
+com.vungle.publisher.FullScreenAdActivity/void onCreate(android.os.Bundle) : $r15 = virtualinvoke $r11.<android.content.Intent: java.lang.String getStringExtra(java.lang.String)>("adId")
+Components: [com.vungle.publisher.VideoFullScreenAdActivity, com.vungle.publisher.MraidFullScreenAdActivity]
+    0 : [adId]
+
+com.vungle.publisher.FullScreenAdActivity/void onCreate(android.os.Bundle) : $r16 = virtualinvoke $r11.<android.content.Intent: java.io.Serializable getSerializableExtra(java.lang.String)>("adType")
+Components: [com.vungle.publisher.VideoFullScreenAdActivity, com.vungle.publisher.MraidFullScreenAdActivity]
+    0 : [adType]
+
+io.fabric.sdk.android.services.common.ApiKey/java.lang.String getApiKeyFromManifest(android.content.Context) : $r4 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>("com.crashlytics.ApiKey")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [com.crashlytics.ApiKey]
+
+io.fabric.sdk.android.services.common.ApiKey/java.lang.String getApiKeyFromManifest(android.content.Context) : $r5 = virtualinvoke $r2.<android.os.Bundle: java.lang.String getString(java.lang.String)>("io.fabric.ApiKey")
+Components: [com.hardlightstudio.dev.sonicdash.plugin.DashActivity]
+    0 : [io.fabric.ApiKey]
+
+universal.tools.notifications.AlarmBroadcastReceiver/void onReceive(android.content.Context,android.content.Intent) : $i1 = virtualinvoke $r4.<android.os.Bundle: int getInt(java.lang.String,int)>("__UT_BADGE_NUMBER", -1)
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [__UT_BADGE_NUMBER]
+
+universal.tools.notifications.AlarmBroadcastReceiver/void onReceive(android.content.Context,android.content.Intent) : $r3 = virtualinvoke $r2.<android.content.Intent: android.os.Parcelable getParcelableExtra(java.lang.String)>("__UT_USER_DATA")
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [__UT_USER_DATA]
+
+universal.tools.notifications.AlarmBroadcastReceiver/void onReceive(android.content.Context,android.content.Intent) : $r5 = virtualinvoke $r4.<android.os.Bundle: java.lang.String getString(java.lang.String)>("__UT_TITLE")
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [__UT_TITLE]
+
+universal.tools.notifications.AlarmBroadcastReceiver/void onReceive(android.content.Context,android.content.Intent) : $r6 = virtualinvoke $r4.<android.os.Bundle: java.lang.String getString(java.lang.String)>("__UT_TEXT")
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [__UT_TEXT]
+
+universal.tools.notifications.AlarmBroadcastReceiver/void onReceive(android.content.Context,android.content.Intent) : $r7 = virtualinvoke $r4.<android.os.Bundle: java.lang.String getString(java.lang.String)>("__UT_NOTIFICATION_PROFILE")
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [__UT_NOTIFICATION_PROFILE]
+
+universal.tools.notifications.AlarmBroadcastReceiver/void onReceive(android.content.Context,android.content.Intent) : $z0 = virtualinvoke $r2.<android.content.Intent: boolean getBooleanExtra(java.lang.String,boolean)>("__UT_REPEATED", 0)
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [__UT_REPEATED]
+
+universal.tools.notifications.Manager$1/android.graphics.Bitmap doInBackground(java.lang.String[]) : $r10 = virtualinvoke $r3.<android.os.Bundle: java.lang.String getString(java.lang.String)>("image_url")
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [image_url]
+
+universal.tools.notifications.Manager/android.app.Notification prepareNotification(android.content.Context,java.lang.String,java.lang.String,int,java.lang.String,android.os.Bundle,android.graphics.Bitmap) : $r7 = virtualinvoke $r1.<android.os.Bundle: java.lang.String getString(java.lang.String)>("notification_group")
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [notification_group]
+
+universal.tools.notifications.Manager/java.lang.String packReceivedNotification(int,android.os.Bundle) : $i0 = virtualinvoke $r0.<android.os.Bundle: int getInt(java.lang.String,int)>("__UT_BADGE_NUMBER", -1)
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [__UT_BADGE_NUMBER]
+
+universal.tools.notifications.Manager/java.lang.String packReceivedNotification(int,android.os.Bundle) : $r10 = virtualinvoke $r0.<android.os.Bundle: java.lang.Object get(java.lang.String)>($r7)
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [(.*)]
+
+universal.tools.notifications.Manager/java.lang.String packReceivedNotification(int,android.os.Bundle) : $r7 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>("__UT_NOTIFICATION_PROFILE")
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [__UT_NOTIFICATION_PROFILE]
+
+universal.tools.notifications.Manager/java.lang.String packReceivedNotification(int,android.os.Bundle) : $r7 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>("__UT_TEXT")
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [__UT_TEXT]
+
+universal.tools.notifications.Manager/java.lang.String packReceivedNotification(int,android.os.Bundle) : $r7 = virtualinvoke $r0.<android.os.Bundle: java.lang.String getString(java.lang.String)>("__UT_TITLE")
+Components: [universal.tools.notifications.AlarmBroadcastReceiver]
+    0 : [__UT_TITLE]
+
+universal.tools.notifications.NotificationIntentService/void onHandleIntent(android.content.Intent) : virtualinvoke $r0.<universal.tools.notifications.NotificationIntentService: void startActivity(android.content.Intent)>($r5)
+Components: [universal.tools.notifications.NotificationIntentService]
+    0 : null
+
+!@#$%^&*
